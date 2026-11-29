@@ -1,0 +1,10 @@
+﻿scenariusz,strategia,sól łącznie [t],przejazdy z posypywaniem,dawka za mała (ryzyko),dawka za duża / zbędna,największa zmiana nastawy [g/m²]
+scenariusz_1_noc_gololedz_snieg,FIS Mamdani (nasz system),16.10,16,0,0,8.00
+scenariusz_1_noc_gololedz_snieg,"Tabela ostra (ta sama wiedza, ostre progi)",16.59,15,0,0,15.00
+scenariusz_1_noc_gololedz_snieg,Stała dawka 15 g/m² przy T_n ≤ +1 °C,16.80,16,1,0,15.00
+scenariusz_2_noc_mrozna_sucha,FIS Mamdani (nasz system),0.00,0,0,0,0.00
+scenariusz_2_noc_mrozna_sucha,"Tabela ostra (ta sama wiedza, ostre progi)",0.00,0,0,0,0.00
+scenariusz_2_noc_mrozna_sucha,Stała dawka 15 g/m² przy T_n ≤ +1 °C,18.90,18,0,18,15.00
+scenariusz_3_odwilz_marznacy_deszcz,FIS Mamdani (nasz system),6.58,8,0,0,9.00
+scenariusz_3_odwilz_marznacy_deszcz,"Tabela ostra (ta sama wiedza, ostre progi)",6.37,7,0,0,15.00
+scenariusz_3_odwilz_marznacy_deszcz,Stała dawka 15 g/m² przy T_n ≤ +1 °C,8.40,8,0,0,15.00

@@ -1,0 +1,65 @@
+﻿T_n [°C],sytuacja (rozporządzenie),wejście FIS,opad [mm/h],RH [%],dawka FIS [g/m²],przedział z rozporządzenia,zgodne
+0,zapobieganie śliskości pośniegowej,początek słabego opadu śniegu,0.40,95.00,8.00,0–10,TAK
+0,zapobieganie gołoledzi / oblodzeniu,"mgła/szron bez opadu, RH > 85 %",0.00,95.00,8.00,0–15,TAK
+0,zapobieganie gołoledzi / oblodzeniu,umiarkowany opad marznący,1.50,95.00,15.00,0–15,TAK
+0,likwidacja gołoledzi / oblodzenia,silny opad / oblodzenie,4.00,95.00,20.00,0–20,TAK
+-1,zapobieganie śliskości pośniegowej,początek słabego opadu śniegu,0.40,95.00,8.00,0–10,TAK
+-1,zapobieganie gołoledzi / oblodzeniu,"mgła/szron bez opadu, RH > 85 %",0.00,95.00,8.00,0–15,TAK
+-1,zapobieganie gołoledzi / oblodzeniu,umiarkowany opad marznący,1.50,95.00,15.00,0–15,TAK
+-1,likwidacja gołoledzi / oblodzenia,silny opad / oblodzenie,4.00,95.00,20.00,0–20,TAK
+-2,zapobieganie śliskości pośniegowej,początek słabego opadu śniegu,0.40,95.00,8.00,0–10,TAK
+-2,zapobieganie gołoledzi / oblodzeniu,"mgła/szron bez opadu, RH > 85 %",0.00,95.00,8.00,0–15,TAK
+-2,zapobieganie gołoledzi / oblodzeniu,umiarkowany opad marznący,1.50,95.00,15.00,0–15,TAK
+-2,likwidacja gołoledzi / oblodzenia,silny opad / oblodzenie,4.00,95.00,20.00,0–20,TAK
+-3,zapobieganie śliskości pośniegowej,początek słabego opadu śniegu,0.40,95.00,15.00,10–15,TAK
+-3,zapobieganie gołoledzi / oblodzeniu,"mgła/szron bez opadu, RH > 85 %",0.00,95.00,15.00,15–20,TAK
+-3,zapobieganie gołoledzi / oblodzeniu,umiarkowany opad marznący,1.50,95.00,20.00,15–20,TAK
+-3,likwidacja gołoledzi / oblodzenia,silny opad / oblodzenie,4.00,95.00,20.00,20–25,TAK
+-4,zapobieganie śliskości pośniegowej,początek słabego opadu śniegu,0.40,95.00,15.00,10–15,TAK
+-4,zapobieganie gołoledzi / oblodzeniu,"mgła/szron bez opadu, RH > 85 %",0.00,95.00,15.00,15–20,TAK
+-4,zapobieganie gołoledzi / oblodzeniu,umiarkowany opad marznący,1.50,95.00,20.00,15–20,TAK
+-4,likwidacja gołoledzi / oblodzenia,silny opad / oblodzenie,4.00,95.00,20.00,20–25,TAK
+-5,zapobieganie śliskości pośniegowej,początek słabego opadu śniegu,0.40,95.00,15.00,10–15,TAK
+-5,zapobieganie gołoledzi / oblodzeniu,"mgła/szron bez opadu, RH > 85 %",0.00,95.00,15.00,15–20,TAK
+-5,zapobieganie gołoledzi / oblodzeniu,umiarkowany opad marznący,1.50,95.00,20.00,15–20,TAK
+-5,likwidacja gołoledzi / oblodzenia,silny opad / oblodzenie,4.00,95.00,20.00,20–25,TAK
+-6,zapobieganie śliskości pośniegowej,początek słabego opadu śniegu,0.40,95.00,15.00,10–15,TAK
+-6,zapobieganie gołoledzi / oblodzeniu,"mgła/szron bez opadu, RH > 85 %",0.00,95.00,15.00,15–20,TAK
+-6,zapobieganie gołoledzi / oblodzeniu,umiarkowany opad marznący,1.50,95.00,20.00,15–20,TAK
+-6,likwidacja gołoledzi / oblodzenia,silny opad / oblodzenie,4.00,95.00,20.00,20–25,TAK
+-7,zapobieganie śliskości pośniegowej,początek słabego opadu śniegu,0.40,95.00,20.00,15–20,TAK
+-7,zapobieganie gołoledzi / oblodzeniu,"mgła/szron bez opadu, RH > 85 %",0.00,95.00,20.00,20–30,TAK
+-7,zapobieganie gołoledzi / oblodzeniu,umiarkowany opad marznący,1.50,95.00,27.07,20–30,TAK
+-7,likwidacja gołoledzi / oblodzenia,silny opad / oblodzenie,4.00,95.00,27.07,25–30,TAK
+-8,zapobieganie śliskości pośniegowej,początek słabego opadu śniegu,0.40,95.00,20.00,15–20,TAK
+-8,zapobieganie gołoledzi / oblodzeniu,"mgła/szron bez opadu, RH > 85 %",0.00,95.00,20.00,20–30,TAK
+-8,zapobieganie gołoledzi / oblodzeniu,umiarkowany opad marznący,1.50,95.00,27.07,20–30,TAK
+-8,likwidacja gołoledzi / oblodzenia,silny opad / oblodzenie,4.00,95.00,27.07,25–30,TAK
+-9,zapobieganie śliskości pośniegowej,początek słabego opadu śniegu,0.40,95.00,20.00,15–20,TAK
+-9,zapobieganie gołoledzi / oblodzeniu,"mgła/szron bez opadu, RH > 85 %",0.00,95.00,20.00,20–30,TAK
+-9,zapobieganie gołoledzi / oblodzeniu,umiarkowany opad marznący,1.50,95.00,27.07,20–30,TAK
+-9,likwidacja gołoledzi / oblodzenia,silny opad / oblodzenie,4.00,95.00,27.07,25–30,TAK
+-10,zapobieganie śliskości pośniegowej,początek słabego opadu śniegu,0.40,95.00,20.00,15–20,TAK
+-10,zapobieganie gołoledzi / oblodzeniu,"mgła/szron bez opadu, RH > 85 %",0.00,95.00,20.00,20–30,TAK
+-10,zapobieganie gołoledzi / oblodzeniu,umiarkowany opad marznący,1.50,95.00,27.07,20–30,TAK
+-10,likwidacja gołoledzi / oblodzenia,silny opad / oblodzenie,4.00,95.00,27.07,25–30,TAK
+-11,zapobieganie śliskości pośniegowej,początek słabego opadu śniegu,0.40,95.00,15.00,15–20,TAK
+-11,zapobieganie gołoledzi / oblodzeniu,"mgła/szron bez opadu, RH > 85 %",0.00,95.00,15.00,15–20,TAK
+-11,zapobieganie gołoledzi / oblodzeniu,umiarkowany opad marznący,1.50,95.00,20.00,15–20,TAK
+-11,likwidacja gołoledzi / oblodzenia,silny opad / oblodzenie,4.00,95.00,27.07,20–30,TAK
+-12,zapobieganie śliskości pośniegowej,początek słabego opadu śniegu,0.40,95.00,15.00,15–20,TAK
+-12,zapobieganie gołoledzi / oblodzeniu,"mgła/szron bez opadu, RH > 85 %",0.00,95.00,15.00,15–20,TAK
+-12,zapobieganie gołoledzi / oblodzeniu,umiarkowany opad marznący,1.50,95.00,20.00,15–20,TAK
+-12,likwidacja gołoledzi / oblodzenia,silny opad / oblodzenie,4.00,95.00,27.07,20–30,TAK
+-13,zapobieganie śliskości pośniegowej,początek słabego opadu śniegu,0.40,95.00,15.00,15–20,TAK
+-13,zapobieganie gołoledzi / oblodzeniu,"mgła/szron bez opadu, RH > 85 %",0.00,95.00,15.00,15–20,TAK
+-13,zapobieganie gołoledzi / oblodzeniu,umiarkowany opad marznący,1.50,95.00,20.00,15–20,TAK
+-13,likwidacja gołoledzi / oblodzenia,silny opad / oblodzenie,4.00,95.00,27.07,20–30,TAK
+-14,zapobieganie śliskości pośniegowej,początek słabego opadu śniegu,0.40,95.00,15.00,15–20,TAK
+-14,zapobieganie gołoledzi / oblodzeniu,"mgła/szron bez opadu, RH > 85 %",0.00,95.00,15.00,15–20,TAK
+-14,zapobieganie gołoledzi / oblodzeniu,umiarkowany opad marznący,1.50,95.00,20.00,15–20,TAK
+-14,likwidacja gołoledzi / oblodzenia,silny opad / oblodzenie,4.00,95.00,27.07,20–30,TAK
+-15,zapobieganie śliskości pośniegowej,początek słabego opadu śniegu,0.40,95.00,15.00,15–20,TAK
+-15,zapobieganie gołoledzi / oblodzeniu,"mgła/szron bez opadu, RH > 85 %",0.00,95.00,15.00,15–20,TAK
+-15,zapobieganie gołoledzi / oblodzeniu,umiarkowany opad marznący,1.50,95.00,20.00,15–20,TAK
+-15,likwidacja gołoledzi / oblodzenia,silny opad / oblodzenie,4.00,95.00,27.07,20–30,TAK

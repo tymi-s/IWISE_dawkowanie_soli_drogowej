@@ -1,0 +1,20 @@
+czas,T_powietrza_C,T_nawierzchni_C,wilgotnosc_proc,opad_mm_h,opis
+15:00,3.0,4.0,68,0.0,"popołudnie, nawierzchnia ogrzana słońcem"
+16:00,2.2,2.5,72,0.0,"zachód słońca, nawierzchnia się wychładza"
+17:00,1.5,1.2,78,0.0,rośnie wilgotność powietrza
+18:00,1.0,0.4,84,0.0,"nawierzchnia ok. 0 °C, wilgotno"
+19:00,0.6,-0.5,88,0.0,ryzyko szronu (RH > 85 %)
+20:00,0.2,-1.2,92,0.0,mgła - warunki gołoledzi
+21:00,-0.3,-1.8,95,0.3,marznąca mżawka
+22:00,-0.8,-2.3,97,0.7,mżawka przechodzi w śnieg
+23:00,-1.4,-2.8,97,1.2,śnieg umiarkowany
+00:00,-2.2,-3.4,96,1.9,śnieg umiarkowany
+01:00,-3.0,-4.1,96,2.8,śnieg silny
+02:00,-3.8,-4.9,95,3.4,śnieg silny
+03:00,-4.8,-5.8,94,2.1,śnieg słabnie
+04:00,-5.8,-6.8,92,1.0,śnieg słaby
+05:00,-6.8,-7.9,89,0.4,ostatnie płatki śniegu
+06:00,-7.8,-9.1,86,0.0,"przejaśnienia, silne wychładzanie"
+07:00,-8.6,-10.4,82,0.0,mroźny poranek
+08:00,-9.0,-11.2,78,0.0,"bardzo silny mróz, coraz suszej"
+09:00,-8.2,-10.6,74,0.0,wschód słońca

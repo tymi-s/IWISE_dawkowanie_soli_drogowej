@@ -1,0 +1,6 @@
+﻿wersja,zgodność z rozporządzeniem,śr. dawka na suchej jezdni [g/m²],dawka przy +3 °C i deszczu [g/m²],największy spadek dawki przy wzroście opadu [g/m²]
+v1 – model bazowy (2 wejścia),32/64,15.00,8.23,0.21
+"v2a – min/max, przejścia 2 °C, zero [0 0 4]",55/64,1.36,1.32,0.36
+"v2b – j.w., zero [−5 0 5]",55/64,0.00,0.00,0.43
+"v2c – j.w., operatory prod/sum",57/64,0.00,0.00,0.00
+v2 – KOŃCOWY: przejścia 1 °C (luki tabeli),64/64,0.00,0.00,0.00

@@ -1,0 +1,11 @@
+﻿scenariusz,opis,T_n [°C],opad [mm/h],RH [%],dawka FIS [g/m²],nastawa [g/m²],tabela ostra [g/m²],oczekiwany przedział,zgodne,chroniona warstwa wody [mm],środek,działanie,interpretacja
+S1,"Sucha, mroźna noc",-8.00,0.00,55,0.00,0.00,0.00,0–0,TAK,,-,Brak posypywania - sucha nawierzchnia i suche powietrze,"brak soli – nie ma wody, sól zostałaby zwiana"
+S2,Szron przy lekkim mrozie,-1.50,0.00,92,8.00,8.00,8.00,0–15,TAK,0.30,sól zwilżona NaCl (70 % soli + 30 % solanki),Posypywanie prewencyjne (szron / gołoledź),mała dawka prewencyjna (rozp.: ≤ 15)
+S3,Mgła – warunki gołoledzi,-5.00,0.00,95,15.00,15.00,15.00,15–20,TAK,0.18,sól zwilżona NaCl (70 % soli + 30 % solanki),Posypywanie prewencyjne (szron / gołoledź),zapobieganie gołoledzi (rozp.: 15–20)
+S4,Początek opadu śniegu,-4.00,0.40,95,15.00,15.00,15.00,10–15,TAK,0.22,sól zwilżona NaCl (70 % soli + 30 % solanki),Posypywanie w trakcie opadu,zapob. śliskości pośniegowej (10–15)
+S5,Marznący deszcz ok. 0 °C,-1.00,1.50,98,15.00,15.00,15.00,0–15,TAK,0.85,sól zwilżona NaCl (70 % soli + 30 % solanki),"Pług (jeśli pada śnieg), potem posypywanie",zapobieganie gołoledzi (rozp.: ≤ 15)
+S6,Śnieżyca przy −8 °C,-8.00,3.50,95,27.10,27.00,27.10,25–30,TAK,0.20,sól zwilżona NaCl (70 % soli + 30 % solanki),"Pług (jeśli pada śnieg), potem posypywanie",likwidacja: pług + max dawka (25–30)
+S7,"Bardzo silny mróz, śnieg",-13.00,1.50,90,20.00,20.00,20.00,15–30,TAK,0.10,mieszanina NaCl + CaCl₂ (2:1…3:1),"Pług (jeśli pada śnieg), potem posypywanie",mieszanina NaCl + CaCl₂ (15–30)
+S8,Odwilż z deszczem,2.50,2.00,97,0.00,0.00,0.00,0–0,TAK,,-,"Brak posypywania - nawierzchnia dodatnia, monitoring",brak soli – nawierzchnia dodatnia
+S9,"Graniczny: T_n = −2,5 °C",-2.50,0.40,95,11.50,12.00,15.00,8–15,TAK,0.27,sól zwilżona NaCl (70 % soli + 30 % solanki),Posypywanie w trakcie opadu,płynnie między 8 a 15 (tabela: skok)
+S10,Graniczny: RH = 76 %,-4.50,0.00,76,4.00,5.00,8.00,0–8,TAK,0.06,sól zwilżona NaCl (70 % soli + 30 % solanki),Posypywanie prewencyjne (szron / gołoledź),początek posypywania prewencyjnego

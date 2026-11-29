@@ -1,0 +1,20 @@
+﻿czas,T_nawierzchni_C,opad_mm_h,wilgotnosc_proc,opis,dawka_FIS_ciagla,nastawa_FIS,nastawa_Tabela ostra,nastawa_Stała dawka,srodek_FIS,dzialanie_FIS,chroniona_woda_mm_FIS,sucha_nawierzchnia,rozporzadzenie_min,rozporzadzenie_max,T_powietrza_C,sol_kg_FIS,ocena_FIS,sol_kg_Tabela ostra,ocena_Tabela ostra,sol_kg_Stała dawka,ocena_Stała dawka
+15:00,1.50,0.00,28.00,"słonecznie, sucho",0.00,0.00,0.00,0.00,-,"Brak posypywania - nawierzchnia dodatnia, monitoring",,True,0.00,0.00,0.50,0.00,OK,0.00,OK,0.00,OK
+16:00,0.20,0.00,30.00,"pogodnie, wypromieniowanie",0.00,0.00,0.00,15.00,-,Brak posypywania - sucha nawierzchnia i suche powietrze,,True,0.00,0.00,-0.50,0.00,OK,0.00,OK,1050.00,za dużo
+17:00,-1.20,0.00,32.00,"pogodnie, wypromieniowanie",0.00,0.00,0.00,15.00,-,Brak posypywania - sucha nawierzchnia i suche powietrze,,True,0.00,0.00,-1.50,0.00,OK,0.00,OK,1050.00,za dużo
+18:00,-2.60,0.00,35.00,"pogodnie, wypromieniowanie",0.00,0.00,0.00,15.00,-,Brak posypywania - sucha nawierzchnia i suche powietrze,,True,0.00,0.00,-2.50,0.00,OK,0.00,OK,1050.00,za dużo
+19:00,-3.80,0.00,37.00,"pogodnie, wypromieniowanie",0.00,0.00,0.00,15.00,-,Brak posypywania - sucha nawierzchnia i suche powietrze,,True,0.00,0.00,-3.30,0.00,OK,0.00,OK,1050.00,za dużo
+20:00,-4.90,0.00,39.00,"pogodnie, wypromieniowanie",0.00,0.00,0.00,15.00,-,Brak posypywania - sucha nawierzchnia i suche powietrze,,True,0.00,0.00,-4.00,0.00,OK,0.00,OK,1050.00,za dużo
+21:00,-5.90,0.00,41.00,"pogodnie, wypromieniowanie",0.00,0.00,0.00,15.00,-,Brak posypywania - sucha nawierzchnia i suche powietrze,,True,0.00,0.00,-4.80,0.00,OK,0.00,OK,1050.00,za dużo
+22:00,-6.80,0.00,43.00,"pogodnie, wypromieniowanie",0.00,0.00,0.00,15.00,-,Brak posypywania - sucha nawierzchnia i suche powietrze,,True,0.00,0.00,-5.50,0.00,OK,0.00,OK,1050.00,za dużo
+23:00,-7.60,0.00,45.00,"pogodnie, wypromieniowanie",0.00,0.00,0.00,15.00,-,Brak posypywania - sucha nawierzchnia i suche powietrze,,True,0.00,0.00,-6.10,0.00,OK,0.00,OK,1050.00,za dużo
+00:00,-8.30,0.00,48.00,"pogodnie, wypromieniowanie",0.00,0.00,0.00,15.00,-,Brak posypywania - sucha nawierzchnia i suche powietrze,,True,0.00,0.00,-6.80,0.00,OK,0.00,OK,1050.00,za dużo
+01:00,-9.00,0.00,50.00,"pogodnie, wypromieniowanie",0.00,0.00,0.00,15.00,-,Brak posypywania - sucha nawierzchnia i suche powietrze,,True,0.00,0.00,-7.40,0.00,OK,0.00,OK,1050.00,za dużo
+02:00,-9.60,0.00,53.00,"pogodnie, wypromieniowanie",0.00,0.00,0.00,15.00,-,Brak posypywania - sucha nawierzchnia i suche powietrze,,True,0.00,0.00,-8.00,0.00,OK,0.00,OK,1050.00,za dużo
+03:00,-10.20,0.00,55.00,"pogodnie, wypromieniowanie",0.00,0.00,0.00,15.00,-,Brak posypywania - sucha nawierzchnia i suche powietrze,,True,0.00,0.00,-8.50,0.00,OK,0.00,OK,1050.00,za dużo
+04:00,-10.80,0.00,57.00,"pogodnie, wypromieniowanie",0.00,0.00,0.00,15.00,-,Brak posypywania - sucha nawierzchnia i suche powietrze,,True,0.00,0.00,-9.00,0.00,OK,0.00,OK,1050.00,za dużo
+05:00,-11.30,0.00,59.00,najzimniej przed świtem,0.00,0.00,0.00,15.00,-,Brak posypywania - sucha nawierzchnia i suche powietrze,,True,0.00,0.00,-9.40,0.00,OK,0.00,OK,1050.00,za dużo
+06:00,-11.80,0.00,61.00,najzimniej przed świtem,0.00,0.00,0.00,15.00,-,Brak posypywania - sucha nawierzchnia i suche powietrze,,True,0.00,0.00,-9.80,0.00,OK,0.00,OK,1050.00,za dużo
+07:00,-12.10,0.00,62.00,najzimniej przed świtem,0.00,0.00,0.00,15.00,-,Brak posypywania - sucha nawierzchnia i suche powietrze,,True,0.00,0.00,-10.00,0.00,OK,0.00,OK,1050.00,za dużo
+08:00,-11.60,0.00,60.00,wschód słońca,0.00,0.00,0.00,15.00,-,Brak posypywania - sucha nawierzchnia i suche powietrze,,True,0.00,0.00,-9.60,0.00,OK,0.00,OK,1050.00,za dużo
+09:00,-10.00,0.00,54.00,"słońce, sucho",0.00,0.00,0.00,15.00,-,Brak posypywania - sucha nawierzchnia i suche powietrze,,True,0.00,0.00,-8.40,0.00,OK,0.00,OK,1050.00,za dużo

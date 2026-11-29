@@ -1,0 +1,76 @@
+[System]
+Name='dawkowanie_soli'
+Type='mamdani'
+Version=2.0
+NumInputs=3
+NumOutputs=1
+NumRules=25
+AndMethod='prod'
+OrMethod='max'
+ImpMethod='prod'
+AggMethod='sum'
+DefuzzMethod='centroid'
+
+[Input1]
+Name='temperatura'
+Range=[-15 5]
+NumMFs=5
+MF1='bardzo_silny_mroz':'trapmf',[-15 -15 -11 -10]
+MF2='silny_mroz':'trapmf',[-11 -10 -7 -6]
+MF3='umiarkowany_mroz':'trapmf',[-7 -6 -3 -2]
+MF4='okolo_zera':'trapmf',[-3 -2 0 1]
+MF5='dodatnia':'trapmf',[0 1 5 5]
+
+[Input2]
+Name='opad'
+Range=[0 5]
+NumMFs=4
+MF1='brak':'trapmf',[0 0 0.05 0.25]
+MF2='slaby':'trapmf',[0.05 0.25 0.7 1.3]
+MF3='umiarkowany':'trapmf',[0.7 1.3 2 3]
+MF4='silny':'trapmf',[2 3 5 5]
+
+[Input3]
+Name='wilgotnosc'
+Range=[20 100]
+NumMFs=3
+MF1='niska':'trapmf',[20 20 72 80]
+MF2='podwyzszona':'trimf',[72 80 90]
+MF3='wysoka':'trapmf',[80 90 100 100]
+
+[Output1]
+Name='dawka'
+Range=[-5 30]
+NumMFs=5
+MF1='zero':'trimf',[-5 0 5]
+MF2='mala':'trimf',[3 8 13]
+MF3='srednia':'trimf',[10 15 20]
+MF4='duza':'trimf',[15 20 25]
+MF5='bardzo_duza':'trapmf',[22 27 30 30]
+
+[Rules]
+5 0 0, 1 (1) : 1
+4 1 1, 1 (1) : 1
+4 1 2, 2 (1) : 1
+4 1 3, 2 (1) : 1
+3 1 1, 1 (1) : 1
+3 1 2, 2 (1) : 1
+3 1 3, 3 (1) : 1
+2 1 1, 1 (1) : 1
+2 1 2, 3 (1) : 1
+2 1 3, 4 (1) : 1
+1 1 1, 1 (1) : 1
+1 1 2, 3 (1) : 1
+1 1 3, 3 (1) : 1
+4 2 0, 2 (1) : 1
+4 3 0, 3 (1) : 1
+4 4 0, 4 (1) : 1
+3 2 0, 3 (1) : 1
+3 3 0, 4 (1) : 1
+3 4 0, 4 (1) : 1
+2 2 0, 4 (1) : 1
+2 3 0, 5 (1) : 1
+2 4 0, 5 (1) : 1
+1 2 0, 3 (1) : 1
+1 3 0, 4 (1) : 1
+1 4 0, 5 (1) : 1

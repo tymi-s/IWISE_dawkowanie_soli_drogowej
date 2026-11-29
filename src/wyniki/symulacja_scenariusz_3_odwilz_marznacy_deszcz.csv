@@ -1,0 +1,14 @@
+﻿czas,T_nawierzchni_C,opad_mm_h,wilgotnosc_proc,opis,dawka_FIS_ciagla,nastawa_FIS,nastawa_Tabela ostra,nastawa_Stała dawka,srodek_FIS,dzialanie_FIS,chroniona_woda_mm_FIS,sucha_nawierzchnia,rozporzadzenie_min,rozporzadzenie_max,T_powietrza_C,sol_kg_FIS,ocena_FIS,sol_kg_Tabela ostra,ocena_Tabela ostra,sol_kg_Stała dawka,ocena_Stała dawka
+06:00,-4.50,0.00,80.00,"mroźny poranek, nadciąga front ciepły",8.00,8.00,8.00,15.00,sól zwilżona NaCl (70 % soli + 30 % solanki),Posypywanie prewencyjne (szron / gołoledź),0.10,False,0.00,20.00,-4.00,560.00,OK,560.00,OK,1050.00,OK
+07:00,-4.00,0.00,84.00,rośnie wilgotność,10.80,11.00,8.00,15.00,sól zwilżona NaCl (70 % soli + 30 % solanki),Posypywanie prewencyjne (szron / gołoledź),0.16,False,0.00,20.00,-3.00,770.00,OK,560.00,OK,1050.00,OK
+08:00,-3.40,0.20,88.00,słaby opad śniegu,14.65,15.00,15.00,15.00,sól zwilżona NaCl (70 % soli + 30 % solanki),Posypywanie w trakcie opadu,0.26,False,10.00,20.00,-2.00,1050.00,OK,1050.00,OK,1050.00,OK
+09:00,-2.60,0.60,92.00,śnieg z deszczem,12.20,12.00,15.00,15.00,sól zwilżona NaCl (70 % soli + 30 % solanki),Posypywanie w trakcie opadu,0.27,False,10.00,15.00,-1.00,840.00,OK,1050.00,OK,1050.00,OK
+10:00,-1.80,1.00,95.00,"marznący deszcz (powietrze 0 °C, nawierzchnia ujemna)",11.50,12.00,15.00,15.00,sól zwilżona NaCl (70 % soli + 30 % solanki),"Pług (jeśli pada śnieg), potem posypywanie",0.38,False,0.00,20.00,0.00,840.00,OK,1050.00,OK,1050.00,OK
+11:00,-1.00,1.40,97.00,marznący deszcz,15.00,15.00,15.00,15.00,sól zwilżona NaCl (70 % soli + 30 % solanki),"Pług (jeśli pada śnieg), potem posypywanie",0.85,False,0.00,15.00,1.00,1050.00,OK,1050.00,OK,1050.00,OK
+12:00,-0.30,1.60,98.00,"deszcz, nawierzchnia ok. 0 °C",15.00,15.00,15.00,15.00,sól zwilżona NaCl (70 % soli + 30 % solanki),"Pług (jeśli pada śnieg), potem posypywanie",2.81,False,0.00,15.00,2.00,1050.00,OK,1050.00,OK,1050.00,OK
+13:00,0.60,1.20,98.00,"deszcz, nawierzchnia dodatnia",5.53,6.00,0.00,15.00,sól zwilżona NaCl (70 % soli + 30 % solanki),Posypywanie w trakcie opadu,,False,0.00,15.00,3.00,420.00,OK,0.00,OK,1050.00,OK
+14:00,1.40,0.80,97.00,odwilż,0.00,0.00,0.00,0.00,-,"Brak posypywania - nawierzchnia dodatnia, monitoring",,False,0.00,15.00,3.80,0.00,OK,0.00,OK,0.00,OK
+15:00,2.10,0.50,95.00,"odwilż, słaby deszcz",0.00,0.00,0.00,0.00,-,"Brak posypywania - nawierzchnia dodatnia, monitoring",,False,0.00,0.00,4.20,0.00,OK,0.00,OK,0.00,OK
+16:00,2.80,0.20,93.00,odwilż,0.00,0.00,0.00,0.00,-,"Brak posypywania - nawierzchnia dodatnia, monitoring",,False,0.00,0.00,4.50,0.00,OK,0.00,OK,0.00,OK
+17:00,2.90,0.00,92.00,koniec opadu,0.00,0.00,0.00,0.00,-,"Brak posypywania - nawierzchnia dodatnia, monitoring",,False,0.00,0.00,4.00,0.00,OK,0.00,OK,0.00,OK
+18:00,2.60,0.00,91.00,"wieczór, dodatnio",0.00,0.00,0.00,0.00,-,"Brak posypywania - nawierzchnia dodatnia, monitoring",,False,0.00,0.00,3.50,0.00,OK,0.00,OK,0.00,OK
