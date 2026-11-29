@@ -57,9 +57,15 @@ Każdy krok ma swój fragment na ekranie. Przykład do pokazania: **T_n = −4 �
 - Wyjaśnić pięć kroków na przykładzie, w kolejności od 1 do 5.
 - Omówić, skąd biorą się reguły (przepisy i wytyczne drogowe) i co znaczą trapezy na wykresach.
 
-## Szybkie pytania, na które warto umieć odpowiedzieć
 
-- *Dlaczego logika rozmyta?* Bo progi w przepisach nie są ostre, a system ma działać podobnie jak doświadczony drogowiec.
-- *Dlaczego trapezy?* Płaska część odpowiada pasmom z rozporządzenia: w tym zakresie zbiór jest pełny.
-- *Dlaczego środek ciężkości?* Uwzględnia wszystkie aktywne reguły, a zmiany wyniku są płynne.
-- *Dlaczego tylko NaCl w obliczeniach?* Model fizyczny opisuje solankę NaCl. Poniżej −10 °C program tylko zaleca mieszaninę NaCl + CaCl₂.
+---
+
+## Pytania, które mogą paść (ściąga)
+
+- **Dlaczego Mamdani, a nie Sugeno lub ANFIS?** Wiedza pochodzi z przepisów i od ekspertów, danych uczących nie ma (ANFIS odpada). Rozmyte konkluzje są czytelne dla człowieka.
+- **Skąd parametry zbiorów?** Z tabeli rozporządzenia (pasma temperatury, dawki), z GDDKiA (RH 85 %), z FHWA (RH 76 %) i z dokładności czujników (strefy przejścia 1 °C). Patrz `dane/zrodla.md`.
+- **Dlaczego wilgotność liczy się tylko bez opadu?** Przy opadzie powietrze jest prawie nasycone i o zagrożeniu decyduje ilość wody z opadu. Bez opadu wilgotność decyduje, czy powstanie szron lub gołoledź.
+- **Dlaczego dawka spada poniżej −10 °C?** Rozporządzenie nie przewiduje tam samej NaCl, tylko mieszaniny z CaCl₂ (skuteczniejsze, mniejsze dawki). Suchy śnieg słabo przymarza, więc podstawą jest pług.
+- **Dlaczego iloczyn i suma zamiast min i max?** Wynik jest średnią ważoną z tabeli reguł, gładką i monotoniczną. Min/max dawało nielogiczne spadki dawki przy wzroście opadu (strojenie, punkt 4).
+- **Po co dziedzina wyjścia od −5?** Żeby zbiór „zero” był symetryczny. Wtedy środek ciężkości może być dokładnie 0, a „zero” waży tyle samo co inne zbiory (strojenie, punkt 2).
+- **Jak sprawdziliście poprawność?** Mamy 13 testów: zgodność z biblioteką scikit-fuzzy i wzorem analitycznym, tabelą rozporządzenia (64/64) i modelem fizycznym solanki, scenariusze S1–S10 oraz symulacje nocy w porównaniu z dwiema strategiami.
